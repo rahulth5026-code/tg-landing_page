@@ -1,56 +1,128 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Telegram Community</title>
-<style>
-*{box-sizing:border-box}
-body{
-margin:0;background:#050608;color:white;
-font-family:Arial,sans-serif;
-min-height:100vh;display:grid;place-items:center;
-padding:20px;
-}
-.card{
-width:100%;max-width:430px;text-align:center;
-padding:35px 23px 40px;
-border:1px solid #292d35;border-radius:30px;
-background:linear-gradient(145deg,#171b22,#08090c);
-}
-.logo{
-width:145px;height:145px;margin:0 auto 35px;
-border:5px solid #168de0;border-radius:50%;
-display:grid;place-items:center;
-background:#101d2b;
-box-shadow:0 0 35px #087acb;
-font-size:30px;font-weight:900;color:#fff;
-}
-h1{font-size:29px;margin:0 0 20px}
-.members{
-display:inline-block;background:#252a32;
-padding:13px 19px;border-radius:30px;
-font-weight:bold;color:#ddd;
-}
-p{color:#b5bac4;line-height:1.8;margin:28px 0}
-.join{
-display:block;background:#168bd0;color:white;
-padding:19px;border-radius:16px;
-text-decoration:none;font-weight:bold;
-font-size:21px;
-}
-small{display:block;color:#858b96;margin-top:23px}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050607">
+  <title>Official Telegram Community</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 18px;
+      background: #050607;
+      color: #f7f8fa;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .card {
+      width: min(100%, 632px);
+      padding: 64px 40px 58px;
+      border: 1px solid #30343a;
+      border-radius: 52px;
+      background: linear-gradient(145deg, #151a20 0%, #101216 48%, #0c0e12 100%);
+      box-shadow: 0 18px 60px rgba(0,0,0,.38), inset 0 1px 0 rgba(255,255,255,.035);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .logo {
+      width: 260px;
+      height: 260px;
+      flex: 0 0 260px;
+      border: 8px solid #0799ed;
+      border-radius: 50%;
+      background: #0b1e2c;
+      box-shadow: 0 0 24px rgba(0,153,237,.55), 0 0 55px rgba(0,153,237,.22);
+      display: grid;
+      place-items: center;
+      font-size: 56px;
+      font-weight: 700;
+      letter-spacing: -2px;
+      margin-bottom: 64px;
+    }
+    h1 {
+      margin: 0 0 38px;
+      font-size: clamp(29px, 6vw, 48px);
+      line-height: 1.15;
+      font-weight: 700;
+      letter-spacing: -.8px;
+    }
+    .community {
+      margin: 0 0 54px;
+      padding: 22px 34px;
+      border-radius: 50px;
+      background: #252a33;
+      color: #e4e6eb;
+      font-size: 27px;
+      font-weight: 600;
+    }
+    .description {
+      max-width: 520px;
+      margin: 0 0 54px;
+      color: #b9bbc3;
+      font-size: 27px;
+      line-height: 1.85;
+    }
+    .join {
+      width: 100%;
+      min-height: 114px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 28px;
+      background: #0798d8;
+      color: white;
+      text-decoration: none;
+      font-size: 38px;
+      font-weight: 700;
+      transition: background .2s ease, transform .2s ease;
+    }
+    .join:hover { background: #08a8ee; transform: translateY(-2px); }
+    .footer {
+      margin: 40px 0 0;
+      color: #858891;
+      font-size: 23px;
+    }
+    @media (max-width: 520px) {
+      body { padding: 16px 12px; }
+      .card {
+        padding: 38px 20px 42px;
+        border-radius: 34px;
+      }
+      .logo {
+        width: 190px;
+        height: 190px;
+        flex-basis: 190px;
+        border-width: 7px;
+        font-size: 44px;
+        margin-bottom: 38px;
+      }
+      h1 { font-size: clamp(23px, 7vw, 32px); margin-bottom: 24px; }
+      .community { font-size: 18px; padding: 14px 22px; margin-bottom: 34px; }
+      .description { font-size: 18px; line-height: 1.7; margin-bottom: 34px; }
+      .join { min-height: 76px; font-size: 26px; border-radius: 20px; }
+      .footer { font-size: 17px; margin-top: 28px; }
+    }
+  </style>
 </head>
 <body>
-<div class="card">
-<div class="logo">TG</div>
-<h1>OFFICIAL TELEGRAM</h1>
-<div class="members">Telegram Community</div>
-<p>Join our official Telegram channel to get the latest updates and new content.</p>
-<a class="join" href="https://t.me/+Cl4XJsH-NI42Njhl">JOIN TELEGRAM</a>
-<small>Welcome to our community</small>
-</div>
+  <main class="card">
+    <div class="logo" aria-label="6 percent logo">6%</div>
+    <h1>OFFICIAL TELEGRAM</h1>
+    <div class="community">Telegram Community</div>
+    <p class="description">
+      Join our official Telegram channel to get the latest updates and new content.
+    </p>
+    <!-- Replace the URL below with your own Telegram channel invite link -->
+    <a class="join" href="https://t.me/+E7N4MzyjG3Y0YmQ1" target="_blank" rel="noopener noreferrer">
+      JOIN TELEGRAM
+    </a>
+    <p class="footer">Welcome to our community</p>
+  </main>
 </body>
 </html>
